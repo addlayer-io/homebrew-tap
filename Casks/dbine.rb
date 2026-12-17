@@ -1,9 +1,9 @@
 cask "dbine" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.9.0"
-  sha256 arm:   "935c6fcc435f1a8060b5043e9163cab43bb9d0a5be6d0c0da9340afcccbe997b",
-         intel: "7e42c464d0ad678ed5e52ca1b6820e0a375c783c7adad24c3d0f6a6ae432ebd7"
+  version "1.10.0"
+  sha256 arm:   "3d2207425458a66a1f410df732be0b26a573d7fe818309cb816d014d81d2db2e",
+         intel: "6ccd1b12b2ec636a6e6699e36f7e40f59a85e890c45d77d3f71ced75f851914f"
 
   url "https://github.com/addlayer-io/dbine/releases/download/v#{version}/DBine_#{version}_#{arch}.dmg",
       verified: "github.com/addlayer-io/dbine/"
